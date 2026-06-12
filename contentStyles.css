@@ -1,0 +1,120 @@
+#y-tts-player {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147483647;
+  width: 320px;
+  max-width: calc(100vw - 36px);
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid rgba(17, 24, 39, 0.18);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 14px 36px rgba(17, 24, 39, 0.24);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+#y-tts-player * {
+  box-sizing: border-box;
+}
+
+.y-tts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.y-tts-header strong {
+  font-size: 15px;
+}
+
+.y-tts-close,
+.y-tts-button {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #111827;
+  cursor: pointer;
+  font: inherit;
+}
+
+.y-tts-close {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+}
+
+.y-tts-button {
+  min-height: 30px;
+  padding: 5px 8px;
+}
+
+.y-tts-close:hover,
+.y-tts-button:hover {
+  background: #e5eef9;
+  border-color: #94a3b8;
+}
+
+.y-tts-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.y-tts-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.y-tts-voice {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.y-tts-status {
+  min-height: 18px;
+  color: #0f172a;
+}
+
+.y-tts-highlight {
+  outline: 2px solid #f59e0b !important;
+  outline-offset: 3px !important;
+  background-color: rgba(245, 158, 11, 0.18) !important;
+  transition: background-color 150ms ease, outline-color 150ms ease;
+}
+
+.y-tts-inline-play {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 22px !important;
+  height: 22px !important;
+  min-width: 22px !important;
+  margin: 0 7px 2px 0 !important;
+  padding: 0 !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16) !important;
+  cursor: pointer !important;
+  font: 12px/1 Arial, Helvetica, sans-serif !important;
+  vertical-align: text-bottom !important;
+}
+
+.y-tts-inline-play:hover {
+  background: #e5eef9 !important;
+  border-color: #94a3b8 !important;
+}

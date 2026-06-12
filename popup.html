@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Y-text-to-speech</title>
+    <style>
+      body {
+        width: 300px;
+        margin: 0;
+        padding: 14px;
+        color: #111827;
+        background: #ffffff;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+
+      .meta {
+        display: grid;
+        gap: 6px;
+        margin-bottom: 14px;
+        color: #334155;
+      }
+
+      .meta div {
+        overflow-wrap: anywhere;
+      }
+
+      .actions {
+        display: grid;
+        gap: 8px;
+      }
+
+      button {
+        min-height: 36px;
+        border: 1px solid #2563eb;
+        border-radius: 6px;
+        padding: 8px 10px;
+        background: #2563eb;
+        color: #ffffff;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 700;
+      }
+
+      button.secondary {
+        background: #ffffff;
+        color: #1f2937;
+        border-color: #cbd5e1;
+      }
+
+      #status {
+        min-height: 20px;
+        margin-top: 10px;
+        color: #475569;
+      }
+
+      #status.error {
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Y-text-to-speech</h1>
+    <div class="meta">
+      <div><strong>Endpoint:</strong> <span id="endpoint"></span></div>
+      <div><strong>Voice:</strong> <span id="voice"></span></div>
+    </div>
+    <div class="actions">
+      <button id="showPlayer" type="button">Enable player</button>
+      <button id="playNow" type="button" class="secondary">Enable and play</button>
+      <button id="openOptions" type="button" class="secondary">Open options</button>
+    </div>
+    <div id="status" role="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
